@@ -1,0 +1,43 @@
+make --dry-run --always-make --keep-going --print-directory
+make: Entering directory `/Users/fqcd/Desktop/work/chargeconservation/tuningCEP/eQCDYukawa/QCDassPQM/parameterized/fixpoint/mub0fpi70'
+gfortran  -c -O2 chebft.f90
+ 
+gfortran  -c -O2 derivs.f90
+ 
+gfortran  -c -O2 dtVdiff1.f90
+ 
+gfortran  -c -O2 dtVdiff2.f90
+ 
+gfortran  -c -O2 eta.f90
+ 
+gfortran  -c -O2 expaPoint.f90
+ 
+gfortran  -c -O2 FRG.f90
+ 
+gfortran  -c -O2 fun.f90
+ 
+gfortran  -c -O2 gapEq.f90
+ 
+gfortran  -c -O2 GAULEG.f90
+ 
+gfortran  -c -O2 initial.f90
+gfortran  -c -O2 intLin.f90
+ 
+gfortran  -c -O2 newt.f90
+gfortran  -c -O2 nfdx.f90
+gfortran  -c -O2 odeint.f90
+ 
+gfortran  -c -O2 phypoint.f90
+ 
+gfortran  -c -O2 phypoint2.f90
+ 
+gfortran  -c -O2 PolyakovEq.f90
+ 
+gfortran  -c -O2 selfEQ.f90
+ 
+gfortran  -c -O2 vInf.f90
+gfortran  -c -O2 fityukawa.f90
+gfortran -o exe -O2 QM.f90 chebft.o derivs.o dtVdiff1.o dtVdiff2.o eta.o expaPoint.o FRG.o fun.o gapEq.o GAULEG.o initial.o intLin.o newt.o nfdx.o odeint.o phypoint.o phypoint2.o PolyakovEq.o selfEQ.o vInf.o fityukawa.o 
+ 
+make: Leaving directory `/Users/fqcd/Desktop/work/chargeconservation/tuningCEP/eQCDYukawa/QCDassPQM/parameterized/fixpoint/mub0fpi70'
+ 
